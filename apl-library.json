@@ -1,0 +1,20 @@
+{
+  "name": "dj_database_url",
+  "package": "dj-database-url",
+  "version": "1.0.0",
+  "title": "مكتبة dj_database_url — مكتبة dj_database_url للغة APL للغة APL",
+  "description": "مكتبة dj_database_url للغة APL. كلمات عربية للغة APL تلف حزمة dj_database_url.",
+  "entry": "dj_database_url_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dj-database-url"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dj_database_url"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dj_database_url"
+}
